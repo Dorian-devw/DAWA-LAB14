@@ -84,13 +84,13 @@ export default function ContactPage() {
 
     < div className = "flex flex-col gap-2" >
       <label htmlFor="message" className = "font-bold text-black text-lg" > Mensaje </label>
-        < textarea
-  id = "message"
-  rows = { 4}
-  placeholder = "Escribe tu mensaje aquí..."
-  className = "border-4 border-black p-3 font-medium outline-none focus:bg-[#f4f4f0] transition-colors resize-y"
-  required
-    > </textarea>
+        <textarea
+          id="message"
+          rows={4}
+          placeholder="Escribe tu mensaje aquí..."
+          className="border-4 border-black p-3 font-medium outline-none focus:bg-[#f4f4f0] transition-colors resize-y"
+          required
+        />
     </div>
 
     < button
